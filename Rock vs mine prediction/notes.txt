@@ -1,0 +1,43 @@
+Sonar rock vs mine predictions project
+
+-> if the submarine crossing the object is rock or a mine.
+
+*workflow*
+-> sonar data obtained frm rock and mine.
+-> to feed into the model and it will predict,
+-> pre process the data thoroughly.
+-> after pre processing ,  we will feed into ML model after train test and splitting.
+
+-> we will use logistic regression coz its a binary classification model.
+
+-> it will becompared to a trained model and then we will provide new data.
+
+
+our data set have 208 instances. last row of R and M represents Rock and Mine respectievely.
+
+numpy for arrays
+pandas fro table lists
+
+
+any doubt follow for - pandas official doccumentaion
+
+#describe function gives statistical measures of the data
+count = number of instances/values
+mea, std, min and percentile means this much values are less than given number
+
+#Find the mean values of the rocks and mines
+
+#separate data and labels 
+
+#feed the separated data into training and test data
+
+#parameters fro train and test
+*spliiting the X and Y to training and testing data
+*test size 0.1 means 10% of data, like 200 ka 10% 20 data to be trained.
+*stratify to ensure to equal number of rock and mine
+*random state is to split the data in a particular order
+
+for ex - (208, 60) (187, 60) (21, 60) - training data 187 training data, 21 test data
+
+
+any accuracy > 70% is good.
